@@ -1,3 +1,4 @@
+[日本語版はこちら](README_JP.md)
 # Hi, I'm itsu19971223 👋
 
 ### Frontend Developer | Student | Programmer
