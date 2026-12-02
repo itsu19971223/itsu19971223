@@ -19,7 +19,8 @@ I'm a student passionate about programming and web development.
 
 ![GitHub Stats](https://github-stats-extended.vercel.app/api?username=itsu19971223&show_icons=true&theme=transparent&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=itsu19971223&layout=compact&theme=transparent&hide_border=true)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=itsu19971223&layout=compact&theme=transparent&hide_border=true)
+
 [![GitHub Streak](https://streak-stats.demolab.com/?user=itsu19971223)](https://git.io/streak-stats)
 
 ---
